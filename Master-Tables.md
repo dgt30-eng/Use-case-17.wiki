@@ -1,6 +1,6 @@
-Estos endpoints devuelven la información sobre los tipos de datos que pueden conformar el evento.
+These endpoints return information about the types of data that can make up the event.
 
-#### Tipos de Evento
+#### Event Types
 
 - Method: GET
 
@@ -21,7 +21,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
   ]
   ```
 
-#### Tipos de Baliza
+#### Beacon Types
 
 - Method: GET
 
