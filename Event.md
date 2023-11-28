@@ -37,3 +37,14 @@ The event is the main part of this data ingestion API. This element is where the
 = Outside risk zone
 
   - hdop * (integer number): DOP value to determine the quality of the GPS information. More information [here](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
+
+#### Requirements
+
+In order to maintain the quality of the messages, the following requirements shall apply to the content of the messages:
+
+* The geographical position must be contained within the Spanish territory.
+* The order, quantity and frequency of the messages are set out below:
+1. Events of type **Inside risk area**, as many messages as the user is inside the risk area, one message every 15 seconds.
+1. Events of type **Exit risk zone**, a single message.
+* The position provided by the GPS must not have an error greater than 5 metres.
+* A maximum age of 30 seconds with respect to UTC time is required.
