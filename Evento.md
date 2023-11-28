@@ -15,4 +15,5 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
     "lon": -3.767109,
     "lat": 41.954368,
     "eventTypeId": "1",
-    "hdop": "5" }
+    "hdop": "5" 
+}
