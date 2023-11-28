@@ -21,7 +21,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 - The details of the master tables and data that can compose the event:
 
-> [Tablas Maestras](/Tablas-Maestras)
+> [Tablas Maestras](/Master-Tables)
 
 - The structure of the event can be seen here:
 
