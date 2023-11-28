@@ -4,32 +4,32 @@ This information can be sent to the DGT 3.0 platform either by IoT devices or by
 The platform has the functionality for the **publication (sending)** of information through a REST API.
 Both the publication and subscription functionality require different access certificates that must be requested and supplied by DGT 3.0. If these certificates have not already been requested, they should be requested from [_soporte@cmobility30.es_](mailto:soporte@cmobility30.es).
 
-A continuación se muestra la URL con las que se accede a la funcionalidad:
-| Modo | URL | Descripción |
+Below are the URLs with which each functionality is accessed:
+| Mode | URL | Description |
 |------|-----|-------------|
-| Publicación | <https://pre.cmobility30.es/use-case-17> | Endpoint del entorno de integración de clientes para la publicación |
+| Publication | <https://pre.cmobility30.es/use-case-17> | Client integration environment endpoint for publishing |
 
-A continuación se describe la funcionalidad.
+The functionality is described below.
 
-## Publicación
+## Publication
 
-Este caso de uso dispone de una API REST para la publicación (envío) de los datos por parte de las empresas que así lo deseen. En los siguientes apartados se pueden encontrar los detalles de esta:
+This use case has a REST API for the publication (sending) of the data by the companies that request it. Details of this can be found in the following sections:
 
-- Los detalles generales para realizar una petición:
+- General details for making a request:
 
 > [General · (cmobility30.es)](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
 
-- Los detalles de las tablas maestras y datos que pueden componer el evento:
+- The details of the master tables and data that can compose the event:
 
 > [Tablas Maestras](/Tablas-Maestras)
 
-- Información relativa al evento que se debe enviar:
+- The structure of the event can be seen here:
 
 > [Evento](/Evento)
 
-## Errores
+## Errors
 
-Como se ha indicado anteriormente, todas las respuestas HTTP que no sean **200 – OK**, se pueden considerar **inválidas**. El formato de la respuesta de error es como el siguiente ejemplo:
+As stated above, all HTTP responses other than **200 – OK**, can be considered **invalid**. The format of the error response is like the following example:
 
 ```json
 {
@@ -39,9 +39,9 @@ Como se ha indicado anteriormente, todas las respuestas HTTP que no sean **200 �
 }
 ```
 
-Estos errores tendrán tres categorías principales:
+These errors will have three main categories:
 
-#### Error de Autentificación
+#### Authentication Error
 
 - HTTP Status: **401 - Unauthorized**
   | Code | Message |
@@ -49,7 +49,7 @@ Estos errores tendrán tres categorías principales:
   | 1 | User not found or valid |
 
 
-#### Error de Cliente
+#### Client Error
 
 - HTTP Status: **400 - Bad Request**
   | Code | Message |
@@ -75,7 +75,7 @@ Estos errores tendrán tres categorías principales:
   | 20 | The event type must be between 2 and 3 |
 
 
-En el caso de obtener un _error 3 - Missing required property_ la respuesta obtenida tendrá un valor en el _message_ que nos indicará los campos que faltan por enviar:
+In the case of getting an error *3 - Missing required property*, the response obtained will have a value in the message that will indicate the missing fields to send:
 
 ```json
 {
@@ -85,7 +85,7 @@ En el caso de obtener un _error 3 - Missing required property_ la respuesta obte
 }
 ```
 
-#### Error de Servidor
+#### Server Error
 
 - HTTP Status: **500 - Internal Server Error**
   | Code | Message |
