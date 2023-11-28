@@ -20,3 +20,24 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
       }
   ]
   ```
+
+#### Tipos de Baliza
+
+- Method: GET
+
+- URL: {baseUrl}/masterTables/v1/**beaconTypes**
+
+- Devuelve lista de elementos (id, name)
+  
+  ```json
+  [
+      {
+          "id": 1,
+          "name": "App"
+      },
+      {
+          "id": 2,
+          "name": "Baliza"
+      }
+  ]
+  ```
