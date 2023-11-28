@@ -25,4 +25,4 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Información relativa al evento que se debe enviar:
 
-> [Tablas Maestras](/Tablas-Maestras)
+> [Evento](/Evento)
