@@ -67,9 +67,13 @@ Estos errores tendrán tres categorías principales:
   | 11 | Missing request header |
   | 12 | Permission denied. Role assigned to user missing |
   | 13 | There is an error in one or more elements of the list |
-  | 14 | Cone use type must be Infraestructure |
-  | 15 | Cone vehicle type must be None |
-  | 16 | Cone beacon type must be Unique |
+  | 14 | The actionId must be unique. This one has been already used |
+  | 15 | The event type is 3. However, event has not been started |
+  | 16 | The event has already been marked as finished |
+  | 17 | The event has already been marked as started |
+  | 18 | Internal error |
+  | 19 | The event had been marked as finished automatically |
+  | 20 | The event type must be between 2 and 3 |
 
 
 En el caso de obtener un _error 3 - Missing required property_ la respuesta obtenida tendrá un valor en el _message_ que nos indicará los campos que faltan por enviar:
