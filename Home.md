@@ -20,3 +20,5 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 > [General · (cmobility30.es)](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
 
 - Los detalles de las tablas maestras y datos que pueden componer el evento:
+
+> [Tablas Maestras](publicacion/Tablas-Maestras)
