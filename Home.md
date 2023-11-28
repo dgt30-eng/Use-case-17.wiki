@@ -71,7 +71,6 @@ Estos errores tendrán tres categorías principales:
   | 15 | The event type is 3. However, event has not been started |
   | 16 | The event has already been marked as finished |
   | 17 | The event has already been marked as started |
-  | 18 | Internal error |
   | 19 | The event had been marked as finished automatically |
   | 20 | The event type must be between 2 and 3 |
 
