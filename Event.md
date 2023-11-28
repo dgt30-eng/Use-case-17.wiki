@@ -44,7 +44,7 @@ In order to maintain the quality of the messages, the following requirements sha
 
 * The geographical position must be contained within the Spanish territory.
 * The order, quantity and frequency of the messages are set out below:
-1. Events of type **Inside risk area**, as many messages as the user is inside the risk area, one message every 15 seconds.
-1. Events of type **Exit risk zone**, a single message.
+  1. Events of type **Inside risk area**, as many messages as the user is inside the risk area, one message every 15 seconds.
+  1. Events of type **Exit risk zone**, a single message.
 * The position provided by the GPS must not have an error greater than 5 metres.
 * A maximum age of 30 seconds with respect to UTC time is required.
