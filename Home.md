@@ -81,7 +81,7 @@ En el caso de obtener un _error 3 - Missing required property_ la respuesta obte
 {
     "status": 400,
     "code": 3,
-    "message": "[deviceTypeId: must not be null, deviceUseTypeId: must not be null, informationQualityId: must not be null]"
+    "message": "[beaconTypeId: must not be null, lon: must not be null]"
 }
 ```
 
