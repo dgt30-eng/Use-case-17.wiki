@@ -47,4 +47,4 @@ In order to maintain the quality of the messages, the following requirements sha
   1. Events of type **Inside risk area**, as many messages as the user is inside the risk area, one message every 15 seconds.
   1. Events of type **Exit risk zone**, a single message.
 * The position provided by the GPS must not have an error greater than 5 metres.
-* A maximum age of 30 seconds with respect to UTC time is required.
+* Events will be accepted with a maximum age of 15 seconds with respect to UTC time, and that is not a future data. In case of non-compliance, an HTTP Status: **400 Bad Request Error** code: 10 will be received
