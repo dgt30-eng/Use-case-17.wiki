@@ -73,6 +73,8 @@ These errors will have three main categories:
   | 17 | The event has already been marked as started |
   | 19 | The event had been marked as finished automatically |
   | 20 | The event type must be between 2 and 3 |
+  | 21 | The event is in the future|
+  | 22 | The event is outside the Spanish territory|
 
 
 In the case of getting an error *3 - Missing required property*, the response obtained will have a value in the message that will indicate the missing fields to send:
