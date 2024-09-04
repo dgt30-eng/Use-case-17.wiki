@@ -63,7 +63,7 @@ In the topic, the events are published in JSON format. Here you can see an examp
 - eventTypeId (integer number): identifier of the event type. Possible values: 2 = Dentro de zona de riesgo, 3 = Salida de zona de riesgo
 
 
-See more information and a connection example [here](https://gitlab.devops.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT).
+See more information and a connection example [here](https://github.com/dgt30-eng/General/wiki/MQTT).
 
 ## Errors
 
